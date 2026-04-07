@@ -1,0 +1,43 @@
+wall_height: 2.8
+door_height: 2.1
+window_height: 1.2
+window_sill_height: 0.9
+wall_thickness: 0.15
+floor_thickness: 0.05
+ceiling: true
+scale_factor: 1.0
+
+layer_mapping:
+  walls:
+    - "A-WALL"
+    - "A-WALL-N"
+    - "A-WALL-E"
+    - "PAREDES"
+    - "WALLS"
+    - "WALL"
+    - "Parede"
+  doors:
+    - "A-DOOR"
+    - "PORTAS"
+    - "DOORS"
+    - "DOOR"
+    - "Porta"
+  windows:
+    - "A-GLAZ"
+    - "A-GLAZ-MULL"
+    - "JANELAS"
+    - "WINDOWS"
+    - "WINDOW"
+    - "Janela"
+  floor:
+    - "A-FLOR"
+    - "PISO"
+    - "FLOOR"
+    - "Piso"
+
+materials:
+  wall_color: [200, 200, 200, 255]
+  floor_color: [180, 160, 140, 255]
+  ceiling_color: [240, 240, 240, 255]
+  door_color: [139, 90, 43, 255]
+  window_color: [173, 216, 230, 128]
